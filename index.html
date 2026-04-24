@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Site feito para a Prova N1 da materia Tecnologias Para Internet I"
+    />
+    <meta name="author" content="Joaquim Brasiliano Goncalves" />
+    <title>Prova 1</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- Nome: Joaquim Brasiliano Gonçalves-->
+    <!-- RA: 5173752-->
+
+    <header>
+      <div>
+        <h1>GePet</h1>
+        <p>Gerencie seu petshop de forma eficiente</p>
+      </div>
+    </header>
+    <nav id="navbar">
+      <div id="links">
+        <a href="#about">Sobre-Nos</a>
+        <a href="#plans">Planos</a>
+        <a href="#contact">Contato</a>
+      </div>
+    </nav>
+    <main>
+      <section id="about">
+        <section class="about-section">
+          <div class="highlight">
+            <p>
+              Pare usar metodos antigos e anti praticos para gerenciar o seu
+              petshop.
+            </p>
+          </div>
+          <figure>
+            <img
+              src="https://nuvemgestor.com.br/software-gestao-empresas/sistema-gerenciamento/software-pet-shops-loja-de-animais-veterinarios/tela-software-para-petshop-profissional-online-sistema-com-app.jpg"
+              alt="Imagens do desing do aplicativo de gerenciamento de petshop"
+            />
+            <figcaption>
+              Figura 1: Tela do dashboard do aplicativo de gerenciamento de
+              petshop
+            </figcaption>
+          </figure>
+        </section>
+        <section class="about-section">
+          <iframe
+            src="https://www.youtube.com/embed/mSIj-ZkKj90?autoplay=1&mute=1&controls=0&loop=1"
+            frameborder="0"
+          ></iframe>
+          <div class="highlight">
+            <p>
+              Venha para GePet otimizar o tempo gasto em agendamentos e controle
+              de estoque
+            </p>
+          </div>
+        </section>
+      </section>
+
+      <section id="plans">
+        <table>
+          <thead>
+            <tr>
+              <th>Plano</th>
+              <th>Beneficios</th>
+              <th>Valores</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Basico</td>
+              <td>Gerenciamento de estoque, gerenciamento de funcionarios</td>
+              <td>R$32,99 / mes</td>
+            </tr>
+            <tr>
+              <td>Avancado</td>
+              <td>Tudo do basico, agendamentos recorrentes e agendamentos</td>
+              <td>R$78,99 / mes</td>
+            </tr>
+            <tr>
+              <td>Personalizado</td>
+              <td>Um plano que faca sentido pra sua empresa</td>
+              <td>A consultar</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="contact">
+        <h3>Entre Em Contato</h3>
+        <form>
+          <div>
+            <fieldset>
+              <legend>Nome</legend>
+              <label for="name">Nome</label>
+              <input
+                type="name"
+                name="name"
+                id="name"
+                placeholder="João Da Silva"
+                required
+              />
+            </fieldset>
+            <fieldset>
+              <legend>Email</legend>
+              <label for="email">Email</label>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="email@email.com"
+                required
+              />
+            </fieldset>
+            <fieldset>
+              <legend>Telefone</legend>
+              <label for="phone">Telefone</label>
+              <input
+                type="tel"
+                name="phone"
+                id="phone"
+                placeholder="(00) 00000-0000"
+                required
+              />
+            </fieldset>
+          </div>
+          <div>
+            <fieldset>
+              <legend><label for="message">Mensagem</label></legend>
+              <textarea
+                name="message"
+                id="message"
+                placeholder="Digite sua mensagem aqui."
+                required
+              ></textarea>
+            </fieldset>
+            <input type="submit" value="Enviar" />
+          </div>
+        </form>
+      </section>
+    </main>
+    <footer><span>Joaquim &reg</span> <span>2026</span></footer>
+  </body>
+</html>

@@ -1,0 +1,193 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  background-color: #cfd9e4;
+}
+
+header {
+  color: white;
+  background-color: rgb(114, 66, 204);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header h1 {
+  text-align: center;
+}
+
+#header div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: normal;
+}
+
+#navbar {
+  background: rgba(255, 255, 255, 0.38);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 0 0px 0px rgba(255, 255, 255, 0);
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  width: 100%;
+  height: 2rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+#links {
+  width: 60%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-around;
+}
+
+#links a {
+  text-decoration: none;
+  font-weight: 600;
+  color: rgb(87, 85, 85);
+  cursor: pointer;
+}
+
+#links a:hover {
+  color: rgb(14, 13, 13);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+#about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6rem;
+  width: 100%;
+  margin: 5px;
+  height: 40%;
+}
+
+.about-section {
+  width: 60%;
+  display: grid;
+  grid-template-columns: 50% 50%;
+}
+
+.about-section iframe {
+  width: 100%;
+  height: 100%;
+}
+
+.highlight {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px 0;
+  overflow: hidden;
+}
+
+.highlight p {
+  color: white;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 4rem;
+  text-shadow: rgb(136, 136, 136) 4px 5px 10px;
+}
+
+#plans {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+thead {
+  background-color: rgb(114, 66, 204);
+  color: white;
+}
+table,
+th,
+td {
+  text-align: center;
+  border-collapse: collapse;
+  padding: 1rem 2rem;
+  border: 2px solid black;
+}
+
+#contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+form {
+  width: 60%;
+  height: 11rem;
+  display: flex;
+  flex-direction: row;
+  row-gap: 10px;
+}
+form div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+}
+
+input {
+  width: 100%;
+  height: 100%;
+}
+textarea {
+  height: 100%;
+}
+
+input[type="submit"] {
+  height: 20%;
+}
+
+input input:focus {
+  border: 2px solid;
+}
+
+footer {
+  height: 2rem;
+  display: flex;
+  color: white;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  background-color: rgb(114, 66, 204);
+}
+
+img {
+  width: 100%;
+}
